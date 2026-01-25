@@ -1,12 +1,11 @@
 public class Piece {
-    public enum Colour {RED, GREEN}
-    public Colour colour;
+    public javafx.scene.paint.Paint colour;
     public boolean isKing = false;
     public int[] position;
 
-    public Piece(Colour colour, int[] position) {
+    public Piece(javafx.scene.paint.Paint colour, int[] position) {
         this.colour = colour;
-        this.position = position;
+        this.position = position;        
     }
     public void crownKing(){
         isKing = true;
