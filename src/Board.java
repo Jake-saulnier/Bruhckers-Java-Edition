@@ -2,6 +2,8 @@ import javafx.scene.layout.*;
 import javafx.scene.paint.Color;
 import javafx.scene.shape.*;
 
+import javafx.scene.image.*;
+
 public class Board {
     private final Piece[][] board = new Piece[8][8];
 
@@ -46,9 +48,9 @@ public class Board {
 		    	cell.getChildren().add(square);
 		    	
 		    	if (board[row][col] != null) {
-		    		Circle piece= new Circle();
-		    		piece.setRadius(tileSize * 0.4);
-		    		piece.setFill(row < 4 ? Color.GREEN : Color.RED);
+		    		ImageView piece = new ImageView(board[row][col].getImage());
+		    		piece.setFitHeight(tileSize * 0.8);
+		    		piece.setFitWidth(tileSize * 0.8);
 		    		cell.getChildren().add(piece);
 		    	}
 		    	grid.add(cell, col, row);
